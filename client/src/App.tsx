@@ -7,6 +7,8 @@ import { ThemeProvider } from "./contexts/ThemeContext";
 import Home from "./pages/Home";
 import Downloads from "./pages/Downloads";
 import Documentation from "./pages/Documentation";
+import Terms from "./pages/Terms";
+import Privacy from "./pages/Privacy";
 
 
 function Router() {
@@ -15,6 +17,8 @@ function Router() {
       <Route path="/" component={Home} />
       <Route path="/downloads" component={Downloads} />
       <Route path="/docs" component={Documentation} />
+      <Route path="/terms" component={Terms} />
+      <Route path="/privacy" component={Privacy} />
       <Route path="/404" component={NotFound} />
       {/* Final fallback route */}
       <Route component={NotFound} />

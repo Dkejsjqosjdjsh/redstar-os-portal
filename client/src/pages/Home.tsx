@@ -287,8 +287,8 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">法律</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">隱私政策</a></li>
-                <li><a href="#" className="hover:text-foreground transition">使用條款</a></li>
+                <li><a href="/privacy" className="hover:text-foreground transition">隱私政策</a></li>
+                <li><a href="/terms" className="hover:text-foreground transition">使用條款</a></li>
                 <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/blob/main/README.md" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">許可證</a></li>
               </ul>
             </div>
