@@ -279,7 +279,7 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">社群</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-portal" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">GitHub</a></li>
+                <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">GitHub</a></li>
                 <li><a href="https://discord.gg/WRj2vRqtdt" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">Discord</a></li>
                 <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/issues" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">報告問題</a></li>
               </ul>
