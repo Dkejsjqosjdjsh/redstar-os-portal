@@ -76,7 +76,7 @@ export default function Downloads() {
                   </p>
                 </div>
                 <div className="space-y-2">
-                  <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStar_3.0_Server_zh_TW_Unlocked.iso" target="_blank" rel="noopener noreferrer">
+                  <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/releases/download/v1.0/RedStar_3.0_Server_zh_TW_Unlocked.iso" target="_blank" rel="noopener noreferrer">
                     <Button className="w-full bg-primary hover:bg-primary/90">
                       <Download className="w-4 h-4 mr-2" />
                       直接下載
@@ -110,7 +110,7 @@ export default function Downloads() {
                   <p className="font-mono text-foreground">5.1 MB</p>
                 </div>
               </div>
-              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.zip" target="_blank" rel="noopener noreferrer" className="w-full">
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/releases/download/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.zip" target="_blank" rel="noopener noreferrer" className="w-full">
                 <Button className="w-full bg-primary hover:bg-primary/90">
                   <Download className="w-4 h-4 mr-2" />
                   下載 ZIP
@@ -130,7 +130,7 @@ export default function Downloads() {
                   <p className="font-mono text-foreground">5.0 MB</p>
                 </div>
               </div>
-              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.tar.gz" target="_blank" rel="noopener noreferrer" className="w-full">
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/releases/download/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.tar.gz" target="_blank" rel="noopener noreferrer" className="w-full">
                 <Button className="w-full bg-primary hover:bg-primary/90">
                   <Download className="w-4 h-4 mr-2" />
                   下載 TAR.GZ
