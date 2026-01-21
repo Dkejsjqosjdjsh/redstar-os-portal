@@ -21,8 +21,11 @@ export default function Home() {
             <a href="#docs" className="text-sm text-muted-foreground hover:text-foreground transition">
               文件
             </a>
-            <a href="#about" className="text-sm text-muted-foreground hover:text-foreground transition">
-              關於
+            <a href="https://discord.gg/WRj2vRqtdt" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-foreground transition">
+              Discord
+            </a>
+            <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-portal" target="_blank" rel="noopener noreferrer" className="text-sm text-muted-foreground hover:text-foreground transition">
+              GitHub
             </a>
           </div>
         </div>
@@ -51,18 +54,22 @@ export default function Home() {
               一個經過深度修改的 Red Star OS 3.0 Server 安裝鏡像，提供完整的繁體中文支援，並移除系統內建的監控與限制機制。
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
-              <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold">
-                <Download className="w-5 h-5 mr-2" />
-                下載 ISO (814 MB)
-              </Button>
-              <Button
-                size="lg"
-                variant="outline"
-                className="border-border hover:bg-card text-foreground"
-              >
-                <FileText className="w-5 h-5 mr-2" />
-                查看文件
-              </Button>
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStar_3.0_Server_zh_TW_Unlocked.iso" target="_blank" rel="noopener noreferrer">
+                <Button size="lg" className="bg-primary hover:bg-primary/90 text-primary-foreground font-semibold w-full">
+                  <Download className="w-5 h-5 mr-2" />
+                  下載 ISO (814 MB)
+                </Button>
+              </a>
+              <a href="#docs">
+                <Button
+                  size="lg"
+                  variant="outline"
+                  className="border-border hover:bg-card text-foreground w-full"
+                >
+                  <FileText className="w-5 h-5 mr-2" />
+                  查看文件
+                </Button>
+              </a>
             </div>
           </div>
         </div>
@@ -135,9 +142,11 @@ export default function Home() {
                   </span>
                 </div>
               </div>
-              <Button className="w-full bg-primary hover:bg-primary/90">
-                下載 ISO 檔案
-              </Button>
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStar_3.0_Server_zh_TW_Unlocked.iso" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button className="w-full bg-primary hover:bg-primary/90">
+                  下載 ISO 檔案
+                </Button>
+              </a>
             </Card>
 
             {/* Language Pack */}
@@ -163,9 +172,11 @@ export default function Home() {
                   <span className="font-mono">v1.0</span>
                 </div>
               </div>
-              <Button variant="outline" className="w-full border-border hover:bg-card text-foreground">
-                下載語言包
-              </Button>
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.zip" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button variant="outline" className="w-full border-border hover:bg-card text-foreground">
+                  下載語言包
+                </Button>
+              </a>
             </Card>
           </div>
         </div>
@@ -252,25 +263,25 @@ export default function Home() {
             <div>
               <h4 className="font-semibold mb-4">關於</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">專案介紹</a></li>
-                <li><a href="#" className="hover:text-foreground transition">技術細節</a></li>
-                <li><a href="#" className="hover:text-foreground transition">修改日誌</a></li>
+                <li><a href="#about" className="hover:text-foreground transition">專案介紹</a></li>
+                <li><a href="#docs" className="hover:text-foreground transition">技術細節</a></li>
+                <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">修改日誌</a></li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-4">資源</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">下載</a></li>
-                <li><a href="#" className="hover:text-foreground transition">文件</a></li>
-                <li><a href="#" className="hover:text-foreground transition">FAQ</a></li>
+                <li><a href="#download" className="hover:text-foreground transition">下載</a></li>
+                <li><a href="#docs" className="hover:text-foreground transition">文件</a></li>
+                <li><a href="/docs" className="hover:text-foreground transition">FAQ</a></li>
               </ul>
             </div>
             <div>
               <h4 className="font-semibold mb-4">社群</h4>
               <ul className="space-y-2 text-sm text-muted-foreground">
-                <li><a href="#" className="hover:text-foreground transition">GitHub</a></li>
-                <li><a href="#" className="hover:text-foreground transition">討論區</a></li>
-                <li><a href="#" className="hover:text-foreground transition">報告問題</a></li>
+                <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-portal" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">GitHub</a></li>
+                <li><a href="https://discord.gg/WRj2vRqtdt" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">Discord</a></li>
+                <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/issues" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">報告問題</a></li>
               </ul>
             </div>
             <div>
@@ -278,7 +289,7 @@ export default function Home() {
               <ul className="space-y-2 text-sm text-muted-foreground">
                 <li><a href="#" className="hover:text-foreground transition">隱私政策</a></li>
                 <li><a href="#" className="hover:text-foreground transition">使用條款</a></li>
-                <li><a href="#" className="hover:text-foreground transition">許可證</a></li>
+                <li><a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/blob/main/README.md" target="_blank" rel="noopener noreferrer" className="hover:text-foreground transition">許可證</a></li>
               </ul>
             </div>
           </div>

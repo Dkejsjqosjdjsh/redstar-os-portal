@@ -52,20 +52,20 @@ export default function Downloads() {
                 <div className="bg-background rounded p-4 font-mono text-xs break-all text-muted-foreground mb-3">
                   a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6
                 </div>
-                <Button
-                  size="sm"
-                  variant="outline"
-                  className="w-full"
-                  onClick={() =>
-                    copyToClipboard(
-                      "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6",
-                      "iso-sha256"
-                    )
-                  }
-                >
-                  <Copy className="w-4 h-4 mr-2" />
-                  {copied === "iso-sha256" ? "已複製" : "複製"}
-                </Button>
+                  <Button
+                    size="sm"
+                    variant="outline"
+                    className="w-full"
+                    onClick={() =>
+                      copyToClipboard(
+                        "a1b2c3d4e5f6g7h8i9j0k1l2m3n4o5p6q7r8s9t0u1v2w3x4y5z6",
+                        "iso-sha256"
+                      )
+                    }
+                  >
+                    <Copy className="w-4 h-4 mr-2" />
+                    {copied === "iso-sha256" ? "已複製" : "複製"}
+                  </Button>
               </div>
 
               <div className="flex flex-col justify-between">
@@ -76,14 +76,18 @@ export default function Downloads() {
                   </p>
                 </div>
                 <div className="space-y-2">
-                  <Button className="w-full bg-primary hover:bg-primary/90">
-                    <Download className="w-4 h-4 mr-2" />
-                    直接下載
-                  </Button>
-                  <Button variant="outline" className="w-full border-border">
-                    <FileText className="w-4 h-4 mr-2" />
-                    Torrent 下載
-                  </Button>
+                  <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStar_3.0_Server_zh_TW_Unlocked.iso" target="_blank" rel="noopener noreferrer">
+                    <Button className="w-full bg-primary hover:bg-primary/90">
+                      <Download className="w-4 h-4 mr-2" />
+                      直接下載
+                    </Button>
+                  </a>
+                  <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases" target="_blank" rel="noopener noreferrer">
+                    <Button variant="outline" className="w-full border-border">
+                      <FileText className="w-4 h-4 mr-2" />
+                      GitHub 倉庫
+                    </Button>
+                  </a>
                 </div>
               </div>
             </div>
@@ -106,10 +110,12 @@ export default function Downloads() {
                   <p className="font-mono text-foreground">5.1 MB</p>
                 </div>
               </div>
-              <Button className="w-full bg-primary hover:bg-primary/90">
-                <Download className="w-4 h-4 mr-2" />
-                下載 ZIP
-              </Button>
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.zip" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button className="w-full bg-primary hover:bg-primary/90">
+                  <Download className="w-4 h-4 mr-2" />
+                  下載 ZIP
+                </Button>
+              </a>
             </Card>
 
             <Card className="bg-card border-border p-6">
@@ -124,10 +130,12 @@ export default function Downloads() {
                   <p className="font-mono text-foreground">5.0 MB</p>
                 </div>
               </div>
-              <Button className="w-full bg-primary hover:bg-primary/90">
-                <Download className="w-4 h-4 mr-2" />
-                下載 TAR.GZ
-              </Button>
+              <a href="https://github.com/Dkejsjqosjdjsh/redstar-os-releases/raw/main/releases/v1.0/RedStarOS_3.0_zh_TW_LangPack_v1.0.tar.gz" target="_blank" rel="noopener noreferrer" className="w-full">
+                <Button className="w-full bg-primary hover:bg-primary/90">
+                  <Download className="w-4 h-4 mr-2" />
+                  下載 TAR.GZ
+                </Button>
+              </a>
             </Card>
           </div>
         </section>
